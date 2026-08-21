@@ -1,0 +1,37 @@
+<html>
+  <head>
+    <title>Post Complaint - CampusCare</title>
+                <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav>
+      <span>Campus Care</span>
+ <a href="index.html">Home</a>
+    <a href="complaint.html">Report Issues</a>
+        <a href="complaints.html">All Complaints</a>
+    <a href="admin.html>Admin</a>
+    a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    </nav>
+    <h1>Report a Problem</h1>
+    <form id="complaintForm">
+      <label>Category</label>
+      <select id="category" name="category" required>
+        <option value="">-- select Category --</option>
+        <option value="water">water</option>
+        <option value="electricity">Electricity</option>
+        <option value="wi-fi">Wi-Fi</option>
+        <option value="Cleanliness">Cleanliness</option>
+        <option value="other">Other</option>
+      </select>
+      <label>Description</label>
+      <textarea id="description" name="description" rows="5" placeholder="Describe the problem in detail" required></textarea>
+      <label>
+        <input type="checkbox" id="anonymous" name="anonymous">Post as anonymous
+      </label>
+      <button type="submit">Submit Complaint</button>
+    </form>
+    <script src="complaint.js"></script>
+  </body>
+</html>

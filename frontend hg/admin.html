@@ -1,0 +1,81 @@
+<html>
+  <head>
+    <title>Admin Dashboard Campus Care</title>
+                    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav>
+      <span>Campus Care</span>
+      <a href="index.html">Home</a>
+    <a href="complaint.html">Report Issues</a>
+        <a href="complaints.html">All Complaints</a>
+    <a href="admin.html>Admin</a>
+    a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    </nav>
+    <h1>Admin Dashboard</h1>
+    <div class="stats">
+    <div class="stat-box">
+      <h2>3</h2>
+      <p>Total Complaints</p>
+    </div>
+    <div class="stat-box">
+      <h2>1</h2>
+      <p>Pending</p>
+    </div>
+    <div class="stat-box"><h2>1</h2>
+    <p>Resolved</p>
+    </div>
+    </div>
+    <h1>Manage Complaints</h1>
+    <div class="complaint-card">
+      <h3>Water</h3>
+      <p>No water supply in Hostel Block A since 3 days.</p>
+      <span class="status-pending">Pending</span>
+      <label>Update Status</label>
+      <select>
+        <option value="pending" selected>Pending</option>
+        <option value="inprogress">In Progress</option>
+        <option value="resolved">Resolved</option>
+      </select>
+    </div>
+    
+      
+    <div class="complaint-card">
+    <h3>Wi-Fi</h3>
+    <p>Wi-Fi not working in Library since morning</p>
+    <span class="status inprogress">In Progress</span>
+    <label>Update Status</label>
+    <select>
+      <option value="pending">Pending</option>
+      <option value="in progress">In Progress</option>
+      <option value="resolved">Resolved</option>
+    </select>
+    </div>
+<div class="complaint-card">
+  <h3>Electricity</h3>
+  <p>Power outage in Block C since yesterday evening.</p>
+  <span class="status pending">Pending</span>
+  <label>Update Status</label>
+  <select>
+    <option value="pending" selected>Pending</option>
+    <option value="inprogress">In Progress</option>
+    <option value="resolved">Resolved</option>
+  </select>
+</div>
+
+<div class="complaint-card">
+  <h3>Cleanliness</h3>
+  <p>Washroom on 2nd floor needs cleaning.</p>
+  <span class="status resolved">Resolved</span>
+
+  <label>Update Status</label>
+  <select>
+    <option value="pending">Pending</option>
+    <option value="inprogress">In Progress</option>
+    <option value="resolved" selected>Resolved</option>
+  </select>
+</div>
+  </body>
+</html>

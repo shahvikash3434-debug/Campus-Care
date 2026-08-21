@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #FAFDFC;
+}
+nav {
+  background-color: #028090;
+  padding: 15px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+nav a {
+ font-size: 30px; 
+}
+nav span {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+h1{
+  color: #0B2B2E;
+  padding: 30px 30px 10px 30px;
+  margin:0;
+}
+p{
+  color: #5C7A7D;
+  padding: 0 30px;
+  font-size: 16px;
+}
+button {
+  background-color: #02C39A;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 15px;
+  border-radius: 6px;
+  margin: 20px 30px;
+  cursor: pointer;
+}
+form {
+  padding: 0 30px;
+  max-width: 400px;
+}
+label  {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #0B2B2E;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+input[type="radio"]{
+  width: auto;
+  margin-right: 5px;
+}
+.role-group {
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+.role-group label {
+  display: inline;
+  font-weight: normal;
+  margin-right: 20px;
+}
+.complaint-card
+{
+  background-color: #F0F7F6;
+  border-radius: 10px;
+  padding: 20px 30px;
+  margin: 20px 30px;
+}
+.complaint-card h3{
+ color:#028090; 
+ margin:0;
+}
+.complaint-card p {
+  padding: 0;
+  margin: 8px 0;
+}
+.status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+.pending
+{
+  background-color: #E67E22;
+}
+.inprogress {
+  background-color: #3498DB;
+}
+.resolved {
+  background-color: #02C39A;
+}
+.stats {
+    display: flex;
+    gap: 20px;
+    padding: 0 30px;
+    margin-top: 20px;
+    }
+    .stat-box {
+    background-color: #F0F7F6;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+     }
+     .stat-box h2 {
+    color: #028090;
+    font-size: 36px;
+    margin: 0;
+     }
+     .stat-box p {
+    padding: 0;
+    margin-top: 8px;
+     }
+     select {
+     width: 100%;
+     padding: 10px;
+     border: 1px solid #CCC;
+     font-size: 14px;
+     margin-top: 5px;
+     }
+     button:hover {
+  background-color: #01A187;
+  cursor: pointer;
+}
+
+nav a:hover {
+  opacity: 0.75;
+}
+.hero {
+  text-align: center;
+  padding: 50px 30px;
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: #F0F7F6;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+.hero h1 {
+  padding: 0;
+}
+.hero p {
+  padding: 0;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+.highlight {
+  color: #02C39A;
+}
